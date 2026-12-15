@@ -253,7 +253,7 @@ module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("os");
 
 /***/ }),
 
-/***/ 6928:
+/***/ 4547:
 /***/ ((module) => {
 
 module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("path");
@@ -323,7 +323,7 @@ module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("zlib");
 
 /***/ }),
 
-/***/ 9201:
+/***/ 6928:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -375,7 +375,7 @@ function closestAttribute(element, name) {
 
 /***/ }),
 
-/***/ 674:
+/***/ 7829:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -453,7 +453,7 @@ function assertUsable(kind, connector) {
 
 /***/ }),
 
-/***/ 4143:
+/***/ 4554:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -462,7 +462,7 @@ function assertUsable(kind, connector) {
 /* harmony export */   pM: () => (/* binding */ findPull)
 /* harmony export */ });
 /* unused harmony exports NEGATIVE_TTL_MS, POSITIVE_TTL_MS */
-/* harmony import */ var _errors_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(6210);
+/* harmony import */ var _errors_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(3331);
 
 //#region src/connectors/github-pull.ts
 const NEGATIVE_TTL_MS = 15e3;
@@ -616,17 +616,17 @@ async function ofMatch(api, identifier, matches) {
 
 /***/ }),
 
-/***/ 6687:
+/***/ 7024:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
 /* harmony export */   $: () => (/* binding */ githubStore),
 /* harmony export */   P: () => (/* binding */ pullReader)
 /* harmony export */ });
-/* harmony import */ var _internal_user_agent_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(9320);
-/* harmony import */ var _errors_js__WEBPACK_IMPORTED_MODULE_1__ = __nccwpck_require__(6210);
-/* harmony import */ var _github_pull_js__WEBPACK_IMPORTED_MODULE_2__ = __nccwpck_require__(4143);
-/* harmony import */ var _export_markdown_js__WEBPACK_IMPORTED_MODULE_3__ = __nccwpck_require__(999);
+/* harmony import */ var _internal_user_agent_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(7651);
+/* harmony import */ var _errors_js__WEBPACK_IMPORTED_MODULE_1__ = __nccwpck_require__(3331);
+/* harmony import */ var _github_pull_js__WEBPACK_IMPORTED_MODULE_2__ = __nccwpck_require__(4554);
+/* harmony import */ var _export_markdown_js__WEBPACK_IMPORTED_MODULE_3__ = __nccwpck_require__(1920);
 
 
 
@@ -885,7 +885,7 @@ function offsetOf(cursor) {
 
 /***/ }),
 
-/***/ 6210:
+/***/ 3331:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -936,7 +936,7 @@ var AmbiguousPullError = class extends Error {
 
 /***/ }),
 
-/***/ 999:
+/***/ 1920:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -944,9 +944,9 @@ var AmbiguousPullError = class extends Error {
 /* harmony export */   k4: () => (/* binding */ exportMarkdown)
 /* harmony export */ });
 /* unused harmony exports FENCE_BUDGET, FENCE_VERSION, UnsupportedFenceError */
-/* harmony import */ var _anchor_label_js__WEBPACK_IMPORTED_MODULE_2__ = __nccwpck_require__(9201);
-/* harmony import */ var _lib_stable_stringify_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(1942);
-/* harmony import */ var _mock_recipe_js__WEBPACK_IMPORTED_MODULE_1__ = __nccwpck_require__(1748);
+/* harmony import */ var _anchor_label_js__WEBPACK_IMPORTED_MODULE_2__ = __nccwpck_require__(6928);
+/* harmony import */ var _lib_stable_stringify_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(7247);
+/* harmony import */ var _mock_recipe_js__WEBPACK_IMPORTED_MODULE_1__ = __nccwpck_require__(3015);
 
 
 
@@ -1232,7 +1232,7 @@ function size(text) {
 
 /***/ }),
 
-/***/ 8417:
+/***/ 3098:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -1240,7 +1240,7 @@ function size(text) {
 /* harmony export */   q7: () => (/* binding */ decideGate)
 /* harmony export */ });
 /* unused harmony exports ADVISORY_AUTHORS, BLOCKING_STATUSES, isAdvisory */
-/* harmony import */ var _anchor_label_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(9201);
+/* harmony import */ var _anchor_label_js__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(6928);
 
 //#region src/gate/decide.ts
 const BLOCKING_STATUSES = [
@@ -1380,7 +1380,7 @@ function plural(count) {
 
 /***/ }),
 
-/***/ 9320:
+/***/ 7651:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -1394,7 +1394,7 @@ const USER_AGENT = "maple-kit";
 
 /***/ }),
 
-/***/ 1942:
+/***/ 7247:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -1442,7 +1442,7 @@ function stableStringify(value, space) {
 
 /***/ }),
 
-/***/ 1748:
+/***/ 3015:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 /* harmony export */ __nccwpck_require__.d(__webpack_exports__, {
@@ -1591,7 +1591,7 @@ function isRecord(value) {
 
 /***/ }),
 
-/***/ 9249:
+/***/ 3972:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __nccwpck_require__) => {
 
 
@@ -1600,10 +1600,10 @@ __nccwpck_require__.d(__webpack_exports__, {
   V: () => (/* binding */ createCommentStore)
 });
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/connectors/capabilities.js
-var capabilities = __nccwpck_require__(674);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/errors.js
-var errors = __nccwpck_require__(6210);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/connectors/capabilities.js
+var capabilities = __nccwpck_require__(7829);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/errors.js
+var errors = __nccwpck_require__(3331);
 ;// CONCATENATED MODULE: ./node_modules/.pnpm/effect@4.0.3/node_modules/effect/dist/Function.js
 
 /**
@@ -6310,7 +6310,7 @@ const Data_Error = core_Error;
  */
 const Data_TaggedError = TaggedError;
 //# sourceMappingURL=Data.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/internal/effect/errors.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/internal/effect/errors.js
 
 //#region src/internal/effect/errors.ts
 var StoreUnavailable = class extends Data_TaggedError("StoreUnavailable") {};
@@ -42384,7 +42384,7 @@ const getCause = exitGetCause;
  */
 const Exit_findErrorOption = exitFindErrorOption;
 //# sourceMappingURL=Exit.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/internal/effect/store.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/internal/effect/store.js
 
 
 
@@ -42486,7 +42486,7 @@ async function unapproveSurface(connector, id) {
 //#endregion
 
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/store.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/store.js
 
 
 //#region src/store.ts
@@ -42699,12 +42699,12 @@ var __webpack_exports__ = {};
 
 // EXTERNAL MODULE: external "node:fs"
 var external_node_fs_ = __nccwpck_require__(3024);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/gate/decide.js
-var decide = __nccwpck_require__(8417);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/store.js + 54 modules
-var store = __nccwpck_require__(9249);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/connectors/github.js
-var github = __nccwpck_require__(6687);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/gate/decide.js
+var decide = __nccwpck_require__(3098);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/store.js + 54 modules
+var store = __nccwpck_require__(3972);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/connectors/github.js
+var github = __nccwpck_require__(7024);
 ;// CONCATENATED MODULE: ./src/comments.ts
 /**
  * Reading the comments the gate decides on.
@@ -42764,8 +42764,8 @@ async function readComments(store, branch) {
     throw new Error(`More than ${String(MAX_PAGES)} pages of comments on ${branch}.`);
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/export/markdown.js
-var markdown = __nccwpck_require__(999);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/export/markdown.js
+var markdown = __nccwpck_require__(1920);
 ;// CONCATENATED MODULE: ./src/sync.ts
 /**
  * The sticky comment `sync` keeps on the pull request.
@@ -42955,9 +42955,9 @@ function eventPayload(env, read) {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/internal/user-agent.js
-var user_agent = __nccwpck_require__(9320);
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_78fd918f0e7f3055c00d559c0e3faa31/node_modules/@maple-kit/core/dist/connectors/github-gate.js
+// EXTERNAL MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/internal/user-agent.js
+var user_agent = __nccwpck_require__(7651);
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@maple-kit+core@0.24.0_vitest@5.0.1_@types+node@26.6.1_msw@2.15.0_@types+node@26.6.1_ty_e06b4ad212d6f607fcd4b9169235e77c/node_modules/@maple-kit/core/dist/connectors/github-gate.js
 
 //#region src/connectors/github-gate.ts
 const CHECK_NAME = "maple/visual-review";
@@ -43259,7 +43259,7 @@ function parseHeaders(raw) {
 
 /** The one place the CLI is imported, so a test can pass a fake instead. */
 async function loadRunCiLint() {
-    return (await Promise.all(/* import() */[__nccwpck_require__.e(899), __nccwpck_require__.e(542)]).then(__nccwpck_require__.bind(__nccwpck_require__, 2899))).runCiLint;
+    return (await Promise.all(/* import() */[__nccwpck_require__.e(887), __nccwpck_require__.e(825)]).then(__nccwpck_require__.bind(__nccwpck_require__, 9887))).runCiLint;
 }
 /** The action's inputs as the CLI's options. A run off a pull request is a dry run. */
 function optionsFor(lint, context, token, appId) {

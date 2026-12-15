@@ -7038,7 +7038,7 @@ var init_chromiumChannels = __esm({
   "packages/utils/chromiumChannels.ts"() {
     "use strict";
     import_os = __toESM(__webpack_require__(857));
-    import_path = __toESM(__webpack_require__(6928));
+    import_path = __toESM(__webpack_require__(4547));
     channelToDefaultUserDataDir = /* @__PURE__ */ new Map([
       ["chrome", {
         "linux": import_path.default.join(import_os.default.homedir(), ".config", "google-chrome"),
@@ -7964,7 +7964,7 @@ var init_webp = __esm({
   "packages/utils/webp/webp.ts"() {
     "use strict";
     import_fs = __toESM(__webpack_require__(9896));
-    import_path2 = __toESM(__webpack_require__(6928));
+    import_path2 = __toESM(__webpack_require__(4547));
     import_webp_codec = __toESM(require_webp_codec());
   }
 });
@@ -8563,7 +8563,7 @@ var init_fileUtils = __esm({
     "use strict";
     import_fs3 = __toESM(__webpack_require__(9896));
     import_os2 = __toESM(__webpack_require__(857));
-    import_path3 = __toESM(__webpack_require__(6928));
+    import_path3 = __toESM(__webpack_require__(4547));
     init_crypto();
     existsAsync = (path67) => new Promise((resolve) => import_fs3.default.stat(path67, (err) => resolve(!err)));
     UNIX_SOCKET_PATH_MAX = 103;
@@ -8866,7 +8866,7 @@ var import_path4, re, methodRe, _coreDir, _boxedStackPrefixes, _showInternalStac
 var init_stackTrace = __esm({
   "packages/utils/stackTrace.ts"() {
     "use strict";
-    import_path4 = __toESM(__webpack_require__(6928));
+    import_path4 = __toESM(__webpack_require__(4547));
     init_env();
     init_debug();
     re = new RegExp(
@@ -9156,7 +9156,7 @@ var init_httpServer = __esm({
   "packages/utils/httpServer.ts"() {
     "use strict";
     import_fs5 = __toESM(__webpack_require__(9896));
-    import_path5 = __toESM(__webpack_require__(6928));
+    import_path5 = __toESM(__webpack_require__(4547));
     init_assert();
     init_crypto();
     init_fileUtils();
@@ -9615,7 +9615,7 @@ var init_profiler = __esm({
   "packages/utils/profiler.ts"() {
     "use strict";
     import_fs7 = __toESM(__webpack_require__(9896));
-    import_path6 = __toESM(__webpack_require__(6928));
+    import_path6 = __toESM(__webpack_require__(4547));
     profileDir = process.env.PWTEST_PROFILE_DIR || "";
   }
 });
@@ -10511,7 +10511,7 @@ var init_extractZip = __esm({
   "packages/utils/third_party/extractZip.ts"() {
     "use strict";
     import_fs9 = __webpack_require__(9896);
-    import_path7 = __toESM(__webpack_require__(6928));
+    import_path7 = __toESM(__webpack_require__(4547));
     import_stream = __toESM(__webpack_require__(2203));
     import_util = __webpack_require__(9023);
     debugPkg = (__webpack_require__(2470).debug);
@@ -10872,7 +10872,7 @@ var import_path8, gracefulFs, retry, onExit, locks, cacheSymbol, cleanupInitiali
 var init_lockfile = __esm({
   "packages/utils/third_party/lockfile.ts"() {
     "use strict";
-    import_path8 = __toESM(__webpack_require__(6928));
+    import_path8 = __toESM(__webpack_require__(4547));
     gracefulFs = (__webpack_require__(2470).gracefulFs);
     retry = (__webpack_require__(2470).retry);
     ({ onExit } = __webpack_require__(2470));
@@ -11423,7 +11423,7 @@ var import_path9, packageRoot, packageJSON, binPath;
 var init_package = __esm({
   "packages/playwright-core/src/package.ts"() {
     "use strict";
-    import_path9 = __toESM(__webpack_require__(6928));
+    import_path9 = __toESM(__webpack_require__(4547));
     packageRoot = import_path9.default.join(__dirname, "..");
     packageJSON = __webpack_require__(7248)(import_path9.default.join(packageRoot, "package.json"));
     binPath = import_path9.default.join(packageRoot, "bin");
@@ -11452,7 +11452,7 @@ var init_traceParser = __esm({
   "packages/playwright-core/src/tools/trace/traceParser.ts"() {
     "use strict";
     import_fs10 = __toESM(__webpack_require__(9896));
-    import_path10 = __toESM(__webpack_require__(6928));
+    import_path10 = __toESM(__webpack_require__(4547));
     init_fileUtils();
     init_zipFile();
     DirTraceLoaderBackend = class {
@@ -11604,7 +11604,7 @@ var init_traceUtils2 = __esm({
   "packages/playwright-core/src/tools/trace/traceUtils.ts"() {
     "use strict";
     import_fs11 = __toESM(__webpack_require__(9896));
-    import_path11 = __toESM(__webpack_require__(6928));
+    import_path11 = __toESM(__webpack_require__(4547));
     init_traceModel();
     init_traceLoader();
     init_protocolFormatter();
@@ -11941,7 +11941,7 @@ var import_path12;
 var init_traceRequests = __esm({
   "packages/playwright-core/src/tools/trace/traceRequests.ts"() {
     "use strict";
-    import_path12 = __toESM(__webpack_require__(6928));
+    import_path12 = __toESM(__webpack_require__(4547));
     init_formatUtils();
     init_traceUtils2();
   }
@@ -19948,7 +19948,7 @@ var init_fileUploadUtils = __esm({
   "packages/playwright-core/src/server/fileUploadUtils.ts"() {
     "use strict";
     import_fs13 = __toESM(__webpack_require__(9896));
-    import_path13 = __toESM(__webpack_require__(6928));
+    import_path13 = __toESM(__webpack_require__(4547));
     init_assert();
     mime4 = (__webpack_require__(2470).mime);
     fileUploadSizeLimit = 50 * 1024 * 1024;
@@ -20036,7 +20036,7 @@ var init_dom = __esm({
   "packages/playwright-core/src/server/dom.ts"() {
     "use strict";
     import_fs14 = __toESM(__webpack_require__(9896));
-    import_path14 = __toESM(__webpack_require__(6928));
+    import_path14 = __toESM(__webpack_require__(4547));
     init_debug();
     init_javascript();
     init_fileUploadUtils();
@@ -25463,7 +25463,7 @@ var import_path15, HarRecorder;
 var init_harRecorder = __esm({
   "packages/playwright-core/src/server/har/harRecorder.ts"() {
     "use strict";
-    import_path15 = __toESM(__webpack_require__(6928));
+    import_path15 = __toESM(__webpack_require__(4547));
     init_serializedFS();
     init_artifact();
     init_harTracer();
@@ -25664,7 +25664,7 @@ var init_tracing = __esm({
     "use strict";
     import_fs15 = __toESM(__webpack_require__(9896));
     import_os5 = __toESM(__webpack_require__(857));
-    import_path16 = __toESM(__webpack_require__(6928));
+    import_path16 = __toESM(__webpack_require__(4547));
     init_protocolMetainfo();
     init_assert();
     init_time();
@@ -32474,7 +32474,7 @@ var init_dependencies = __esm({
     childProcess2 = __toESM(__webpack_require__(5317));
     import_fs16 = __toESM(__webpack_require__(9896));
     import_os6 = __toESM(__webpack_require__(857));
-    import_path17 = __toESM(__webpack_require__(6928));
+    import_path17 = __toESM(__webpack_require__(4547));
     init_ascii();
     init_hostPlatform();
     init_spawnAsync();
@@ -32635,7 +32635,7 @@ var init_browserFetcher = __esm({
     childProcess3 = __toESM(__webpack_require__(5317));
     import_fs17 = __toESM(__webpack_require__(9896));
     import_os7 = __toESM(__webpack_require__(857));
-    import_path18 = __toESM(__webpack_require__(6928));
+    import_path18 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_debugLogger();
     init_fileUtils();
@@ -32751,7 +32751,7 @@ var init_oopDownloadBrowserMain = __esm({
   "packages/playwright-core/src/server/registry/oopDownloadBrowserMain.ts"() {
     "use strict";
     import_fs18 = __toESM(__webpack_require__(9896));
-    import_path19 = __toESM(__webpack_require__(6928));
+    import_path19 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_env();
     init_network();
@@ -32905,7 +32905,7 @@ var init_registry = __esm({
     "use strict";
     import_fs19 = __toESM(__webpack_require__(9896));
     import_os8 = __toESM(__webpack_require__(857));
-    import_path20 = __toESM(__webpack_require__(6928));
+    import_path20 = __toESM(__webpack_require__(4547));
     util = __toESM(__webpack_require__(9023));
     init_ascii();
     init_debugLogger();
@@ -34084,7 +34084,7 @@ var init_launchApp = __esm({
   "packages/playwright-core/src/server/launchApp.ts"() {
     "use strict";
     import_fs20 = __toESM(__webpack_require__(9896));
-    import_path21 = __toESM(__webpack_require__(6928));
+    import_path21 = __toESM(__webpack_require__(4547));
     init_debug();
     init_stackTrace();
     init_ascii();
@@ -37152,7 +37152,7 @@ var import_path22, jpegjs2, fps, VideoRecorder, FfmpegVideoRecorder;
 var init_videoRecorder = __esm({
   "packages/playwright-core/src/server/videoRecorder.ts"() {
     "use strict";
-    import_path22 = __toESM(__webpack_require__(6928));
+    import_path22 = __toESM(__webpack_require__(4547));
     init_processLauncher();
     init_assert();
     init_crypto();
@@ -38436,7 +38436,7 @@ var import_path23, CRBrowser, CREvents, CRBrowserContext;
 var init_crBrowser = __esm({
   "packages/playwright-core/src/server/chromium/crBrowser.ts"() {
     "use strict";
-    import_path23 = __toESM(__webpack_require__(6928));
+    import_path23 = __toESM(__webpack_require__(4547));
     init_assert();
     init_crypto();
     init_artifact();
@@ -38936,7 +38936,7 @@ var init_android = __esm({
     import_events7 = __webpack_require__(4434);
     import_fs24 = __toESM(__webpack_require__(9896));
     import_os9 = __toESM(__webpack_require__(857));
-    import_path24 = __toESM(__webpack_require__(6928));
+    import_path24 = __toESM(__webpack_require__(4547));
     init_pipeTransport();
     init_crypto();
     init_debug();
@@ -39760,7 +39760,7 @@ var init_browserType = __esm({
     "use strict";
     import_fs25 = __toESM(__webpack_require__(9896));
     import_os10 = __toESM(__webpack_require__(857));
-    import_path25 = __toESM(__webpack_require__(6928));
+    import_path25 = __toESM(__webpack_require__(4547));
     init_assert();
     init_manualPromise();
     init_time();
@@ -43155,7 +43155,7 @@ var init_chromium = __esm({
     "use strict";
     import_fs27 = __toESM(__webpack_require__(9896));
     import_os11 = __toESM(__webpack_require__(857));
-    import_path26 = __toESM(__webpack_require__(6928));
+    import_path26 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_ascii();
     init_chromiumChannels();
@@ -43938,7 +43938,7 @@ var init_firefoxPrefs = __esm({
   "packages/playwright-core/src/server/bidi/third_party/firefoxPrefs.ts"() {
     "use strict";
     import_fs28 = __toESM(__webpack_require__(9896));
-    import_path27 = __toESM(__webpack_require__(6928));
+    import_path27 = __toESM(__webpack_require__(4547));
   }
 });
 
@@ -43948,7 +43948,7 @@ var init_bidiFirefox = __esm({
   "packages/playwright-core/src/server/bidi/bidiFirefox.ts"() {
     "use strict";
     import_os13 = __toESM(__webpack_require__(857));
-    import_path28 = __toESM(__webpack_require__(6928));
+    import_path28 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_ascii();
     init_browserType();
@@ -44257,7 +44257,7 @@ var init_electron = __esm({
     "use strict";
     import_fs29 = __toESM(__webpack_require__(9896));
     import_os14 = __toESM(__webpack_require__(857));
-    import_path29 = __toESM(__webpack_require__(6928));
+    import_path29 = __toESM(__webpack_require__(4547));
     readline2 = __toESM(__webpack_require__(3785));
     init_ascii();
     init_debugLogger();
@@ -46014,7 +46014,7 @@ var init_firefox = __esm({
   "packages/playwright-core/src/server/firefox/firefox.ts"() {
     "use strict";
     import_os15 = __toESM(__webpack_require__(857));
-    import_path30 = __toESM(__webpack_require__(6928));
+    import_path30 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_ascii();
     init_ffBrowser();
@@ -50661,7 +50661,7 @@ var init_wvBrowser = __esm({
   "packages/playwright-core/src/server/webkit/webview/wvBrowser.ts"() {
     "use strict";
     import_os16 = __toESM(__webpack_require__(857));
-    import_path31 = __toESM(__webpack_require__(6928));
+    import_path31 = __toESM(__webpack_require__(4547));
     init_debugLogger();
     init_fileUtils();
     init_network();
@@ -50941,7 +50941,7 @@ var import_path32, kWSLDistribution, kWSLUser, kWSLHome, WebKit;
 var init_webkit = __esm({
   "packages/playwright-core/src/server/webkit/webkit.ts"() {
     "use strict";
-    import_path32 = __toESM(__webpack_require__(6928));
+    import_path32 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_ascii();
     init_spawnAsync();
@@ -51137,7 +51137,7 @@ var init_recorderApp = __esm({
   "packages/playwright-core/src/server/recorder/recorderApp.ts"() {
     "use strict";
     import_fs30 = __toESM(__webpack_require__(9896));
-    import_path33 = __toESM(__webpack_require__(6928));
+    import_path33 = __toESM(__webpack_require__(4547));
     init_debug();
     init_eventsHelper();
     init_languages();
@@ -52532,7 +52532,7 @@ var init_serverRegistry = __esm({
     import_events14 = __webpack_require__(4434);
     import_fs33 = __toESM(__webpack_require__(9896));
     import_net6 = __toESM(__webpack_require__(9278));
-    import_path34 = __toESM(__webpack_require__(6928));
+    import_path34 = __toESM(__webpack_require__(4547));
     import_os17 = __toESM(__webpack_require__(857));
     init_package();
     chokidar = (__webpack_require__(2470).chokidar);
@@ -54274,7 +54274,7 @@ var init_browserContextDispatcher = __esm({
   "packages/playwright-core/src/server/dispatchers/browserContextDispatcher.ts"() {
     "use strict";
     import_fs37 = __toESM(__webpack_require__(9896));
-    import_path35 = __toESM(__webpack_require__(6928));
+    import_path35 = __toESM(__webpack_require__(4547));
     init_urlMatch();
     init_crypto();
     init_fileUtils();
@@ -55749,7 +55749,7 @@ var init_harBackend = __esm({
   "packages/playwright-core/src/server/harBackend.ts"() {
     "use strict";
     import_fs38 = __toESM(__webpack_require__(9896));
-    import_path36 = __toESM(__webpack_require__(6928));
+    import_path36 = __toESM(__webpack_require__(4547));
     init_crypto();
     init_fileUtils();
     redirectStatus2 = [301, 302, 303, 307, 308];
@@ -56035,7 +56035,7 @@ var init_localUtils = __esm({
     "use strict";
     import_fs39 = __toESM(__webpack_require__(9896));
     import_os18 = __toESM(__webpack_require__(857));
-    import_path37 = __toESM(__webpack_require__(6928));
+    import_path37 = __toESM(__webpack_require__(4547));
     init_manualPromise();
     init_traceUtils();
     init_assert();
@@ -56591,7 +56591,7 @@ var init_traceViewer = __esm({
   "packages/playwright-core/src/server/trace/viewer/traceViewer.ts"() {
     "use strict";
     import_fs40 = __toESM(__webpack_require__(9896));
-    import_path38 = __toESM(__webpack_require__(6928));
+    import_path38 = __toESM(__webpack_require__(4547));
     import_url = __toESM(__webpack_require__(7016));
     init_httpServer();
     init_processLauncher();
@@ -58225,7 +58225,7 @@ var init_fileUtils2 = __esm({
   "packages/playwright-core/src/client/fileUtils.ts"() {
     "use strict";
     import_fs42 = __toESM(__webpack_require__(9896));
-    import_path39 = __toESM(__webpack_require__(6928));
+    import_path39 = __toESM(__webpack_require__(4547));
     fileUploadSizeLimit2 = 50 * 1024 * 1024;
   }
 });
@@ -59317,7 +59317,7 @@ var init_fetch2 = __esm({
   "packages/playwright-core/src/client/fetch.ts"() {
     "use strict";
     fs44 = __toESM(__webpack_require__(9896));
-    import_path40 = __toESM(__webpack_require__(6928));
+    import_path40 = __toESM(__webpack_require__(4547));
     import_util4 = __webpack_require__(9023);
     init_assert();
     init_headers();
@@ -60907,7 +60907,7 @@ var init_elementHandle = __esm({
   "packages/playwright-core/src/client/elementHandle.ts"() {
     "use strict";
     import_fs46 = __toESM(__webpack_require__(9896));
-    import_path41 = __toESM(__webpack_require__(6928));
+    import_path41 = __toESM(__webpack_require__(4547));
     import_stream7 = __toESM(__webpack_require__(2203));
     init_assert();
     init_rtti();
@@ -61420,7 +61420,7 @@ var init_page2 = __esm({
     "use strict";
     import_fs47 = __toESM(__webpack_require__(9896));
     inspector = __toESM(__webpack_require__(264));
-    import_path42 = __toESM(__webpack_require__(6928));
+    import_path42 = __toESM(__webpack_require__(4547));
     init_abortSignal();
     init_assert();
     init_headers();
@@ -62308,7 +62308,7 @@ var init_browserContext2 = __esm({
   "packages/playwright-core/src/client/browserContext.ts"() {
     "use strict";
     import_fs48 = __toESM(__webpack_require__(9896));
-    import_path43 = __toESM(__webpack_require__(6928));
+    import_path43 = __toESM(__webpack_require__(4547));
     init_headers();
     init_urlMatch();
     init_rtti();
@@ -63381,7 +63381,7 @@ var import_path44, BrowserType2;
 var init_browserType2 = __esm({
   "packages/playwright-core/src/client/browserType.ts"() {
     "use strict";
-    import_path44 = __toESM(__webpack_require__(6928));
+    import_path44 = __toESM(__webpack_require__(4547));
     init_assert();
     init_headers();
     init_browser2();
@@ -64310,7 +64310,7 @@ var init_logFile = __esm({
   "packages/playwright-core/src/tools/backend/logFile.ts"() {
     "use strict";
     import_fs51 = __toESM(__webpack_require__(9896));
-    import_path45 = __toESM(__webpack_require__(6928));
+    import_path45 = __toESM(__webpack_require__(4547));
     debug5 = (__webpack_require__(2470).debug);
     LogFile = class {
       constructor(context, startTime, filePrefix, title) {
@@ -65219,7 +65219,7 @@ var init_context = __esm({
     "use strict";
     import_fs52 = __toESM(__webpack_require__(9896));
     import_os19 = __toESM(__webpack_require__(857));
-    import_path46 = __toESM(__webpack_require__(6928));
+    import_path46 = __toESM(__webpack_require__(4547));
     init_stringUtils();
     init_disposable();
     init_eventsHelper();
@@ -65607,7 +65607,7 @@ var init_response = __esm({
   "packages/playwright-core/src/tools/backend/response.ts"() {
     "use strict";
     import_fs53 = __toESM(__webpack_require__(9896));
-    import_path47 = __toESM(__webpack_require__(6928));
+    import_path47 = __toESM(__webpack_require__(4547));
     init_codegen();
     init_tab();
     init_context();
@@ -65865,7 +65865,7 @@ var init_sessionLog = __esm({
   "packages/playwright-core/src/tools/backend/sessionLog.ts"() {
     "use strict";
     import_fs54 = __toESM(__webpack_require__(9896));
-    import_path48 = __toESM(__webpack_require__(6928));
+    import_path48 = __toESM(__webpack_require__(4547));
     init_context();
     init_response();
     debug9 = (__webpack_require__(2470).debug);
@@ -67582,7 +67582,7 @@ var import_path49, z21, screenshotSchema, screenshot, screenshot_default;
 var init_screenshot = __esm({
   "packages/playwright-core/src/tools/backend/screenshot.ts"() {
     "use strict";
-    import_path49 = __toESM(__webpack_require__(6928));
+    import_path49 = __toESM(__webpack_require__(4547));
     init_stringUtils();
     init_tool();
     init_snapshot();
@@ -69968,7 +69968,7 @@ var init_installSkills = __esm({
     "use strict";
     import_fs57 = __toESM(__webpack_require__(9896));
     import_os20 = __toESM(__webpack_require__(857));
-    import_path50 = __toESM(__webpack_require__(6928));
+    import_path50 = __toESM(__webpack_require__(4547));
     init_package();
     allSkills = ["playwright-cli", "playwright-component-testing", "playwright-trace"];
   }
@@ -70230,7 +70230,7 @@ var import_path51;
 var init_installActions = __esm({
   "packages/playwright-core/src/cli/installActions.ts"() {
     "use strict";
-    import_path51 = __toESM(__webpack_require__(6928));
+    import_path51 = __toESM(__webpack_require__(4547));
     init_ascii();
     init_env();
     init_assert();
@@ -70511,7 +70511,7 @@ var init_browserActions = __esm({
     "use strict";
     import_fs59 = __toESM(__webpack_require__(9896));
     import_os21 = __toESM(__webpack_require__(857));
-    import_path52 = __toESM(__webpack_require__(6928));
+    import_path52 = __toESM(__webpack_require__(4547));
     init_processLauncher();
     init_manualPromise();
     init_inprocess();
@@ -70590,7 +70590,7 @@ var init_extension = __esm({
   "packages/playwright-core/src/tools/utils/extension.ts"() {
     "use strict";
     import_fs60 = __toESM(__webpack_require__(9896));
-    import_path53 = __toESM(__webpack_require__(6928));
+    import_path53 = __toESM(__webpack_require__(4547));
     playwrightExtensionId = "mmlmfjhmonkocbjadbfplnigmagldckm";
     playwrightExtensionInstallUrl = `https://chromewebstore.google.com/detail/playwright-extension/${playwrightExtensionId}`;
   }
@@ -70659,7 +70659,7 @@ var init_channelSessions = __esm({
     import_fs61 = __toESM(__webpack_require__(9896));
     import_net8 = __toESM(__webpack_require__(9278));
     import_os22 = __toESM(__webpack_require__(857));
-    import_path54 = __toESM(__webpack_require__(6928));
+    import_path54 = __toESM(__webpack_require__(4547));
     init_extension();
     channelToUserDataDir = /* @__PURE__ */ new Map([
       ["chrome", {
@@ -70761,7 +70761,7 @@ var import_path55, TextOutput, JsonOutput;
 var init_output = __esm({
   "packages/playwright-core/src/tools/cli-client/output.ts"() {
     "use strict";
-    import_path55 = __toESM(__webpack_require__(6928));
+    import_path55 = __toESM(__webpack_require__(4547));
     init_extension();
     TextOutput = class {
       constructor() {
@@ -71086,7 +71086,7 @@ var init_registry2 = __esm({
     import_crypto29 = __toESM(__webpack_require__(6982));
     import_fs62 = __toESM(__webpack_require__(9896));
     import_os23 = __toESM(__webpack_require__(857));
-    import_path56 = __toESM(__webpack_require__(6928));
+    import_path56 = __toESM(__webpack_require__(4547));
     init_package();
     Registry2 = class _Registry {
       constructor(files) {
@@ -71262,7 +71262,7 @@ var init_session = __esm({
     import_fs63 = __toESM(__webpack_require__(9896));
     import_net9 = __toESM(__webpack_require__(9278));
     import_os24 = __toESM(__webpack_require__(857));
-    import_path57 = __toESM(__webpack_require__(6928));
+    import_path57 = __toESM(__webpack_require__(4547));
     init_package();
     init_socketConnection();
     init_registry2();
@@ -71839,7 +71839,7 @@ var init_program = __esm({
     "use strict";
     import_child_process5 = __webpack_require__(5317);
     import_os25 = __toESM(__webpack_require__(857));
-    import_path58 = __toESM(__webpack_require__(6928));
+    import_path58 = __toESM(__webpack_require__(4547));
     init_channelSessions();
     init_output();
     init_registry2();
@@ -72785,7 +72785,7 @@ var init_config2 = __esm({
   "packages/playwright-core/src/tools/mcp/config.ts"() {
     "use strict";
     import_fs65 = __toESM(__webpack_require__(9896));
-    import_path59 = __toESM(__webpack_require__(6928));
+    import_path59 = __toESM(__webpack_require__(4547));
     import_os26 = __toESM(__webpack_require__(857));
     init_fileUtils();
     init_inprocess();
@@ -73432,7 +73432,7 @@ var import_path60, debug16, debugLogger3;
 var init_extensionContextFactory = __esm({
   "packages/playwright-core/src/tools/mcp/extensionContextFactory.ts"() {
     "use strict";
-    import_path60 = __toESM(__webpack_require__(6928));
+    import_path60 = __toESM(__webpack_require__(4547));
     init_chromiumChannels();
     init_inprocess();
     init_extension();
@@ -73637,7 +73637,7 @@ var init_browserFactory = __esm({
     "use strict";
     import_crypto31 = __toESM(__webpack_require__(6982));
     import_fs66 = __toESM(__webpack_require__(9896));
-    import_path61 = __toESM(__webpack_require__(6928));
+    import_path61 = __toESM(__webpack_require__(4547));
     init_inprocess();
     init_registry();
     init_log();
@@ -74027,7 +74027,7 @@ var init_outofprocess = __esm({
   "packages/playwright-core/src/outofprocess.ts"() {
     "use strict";
     childProcess4 = __toESM(__webpack_require__(5317));
-    import_path62 = __toESM(__webpack_require__(6928));
+    import_path62 = __toESM(__webpack_require__(4547));
     init_pipeTransport();
     init_manualPromise();
     init_stackTrace();
@@ -74393,7 +74393,7 @@ var init_daemon = __esm({
     "use strict";
     import_fs67 = __toESM(__webpack_require__(9896));
     import_net10 = __toESM(__webpack_require__(9278));
-    import_path63 = __toESM(__webpack_require__(6928));
+    import_path63 = __toESM(__webpack_require__(4547));
     init_network();
     init_fileUtils();
     init_processLauncher();
@@ -74528,7 +74528,7 @@ var init_program4 = __esm({
     "use strict";
     import_fs68 = __toESM(__webpack_require__(9896));
     import_os28 = __toESM(__webpack_require__(857));
-    import_path64 = __toESM(__webpack_require__(6928));
+    import_path64 = __toESM(__webpack_require__(4547));
     init_env();
     init_processLauncher();
     init_daemon();
@@ -74599,7 +74599,7 @@ var import_path65, import_os29, import_fs69, import_crypto32, import_child_proce
 var init_dashboardController = __esm({
   "packages/playwright-core/src/tools/dashboard/dashboardController.ts"() {
     "use strict";
-    import_path65 = __toESM(__webpack_require__(6928));
+    import_path65 = __toESM(__webpack_require__(4547));
     import_os29 = __toESM(__webpack_require__(857));
     import_fs69 = __toESM(__webpack_require__(9896));
     import_crypto32 = __toESM(__webpack_require__(6982));
@@ -75789,7 +75789,7 @@ var init_dashboardApp = __esm({
   "packages/playwright-core/src/tools/dashboard/dashboardApp.ts"() {
     "use strict";
     import_fs70 = __toESM(__webpack_require__(9896));
-    import_path66 = __toESM(__webpack_require__(6928));
+    import_path66 = __toESM(__webpack_require__(4547));
     import_net11 = __toESM(__webpack_require__(9278));
     init_httpServer();
     init_fileUtils();
@@ -77593,7 +77593,7 @@ var require_ini = __commonJS({
 var require_main = __commonJS({
   "node_modules/dotenv/lib/main.js"(exports2, module2) {
     var fs7 = __webpack_require__(9896);
-    var path4 = __webpack_require__(6928);
+    var path4 = __webpack_require__(4547);
     var os2 = __webpack_require__(857);
     var crypto4 = __webpack_require__(6982);
     var TIPS = [
@@ -100327,7 +100327,7 @@ var require_buffer_from = __commonJS({
 var require_source_map_support = __commonJS({
   "node_modules/source-map-support/source-map-support.js"(exports2, module2) {
     var SourceMapConsumer = require_source_map().SourceMapConsumer;
-    var path4 = __webpack_require__(6928);
+    var path4 = __webpack_require__(4547);
     var fs7;
     try {
       fs7 = __webpack_require__(9896);
@@ -121512,7 +121512,7 @@ var require_isexe = __commonJS({
 var require_which = __commonJS({
   "node_modules/which/which.js"(exports2, module2) {
     var isWindows2 = process.platform === "win32" || process.env.OSTYPE === "cygwin" || process.env.OSTYPE === "msys";
-    var path4 = __webpack_require__(6928);
+    var path4 = __webpack_require__(4547);
     var COLON = isWindows2 ? ";" : ":";
     var isexe = require_isexe();
     var getNotFoundError = (cmd) => Object.assign(new Error(`not found: ${cmd}`), { code: "ENOENT" });
@@ -121625,7 +121625,7 @@ var require_path_key = __commonJS({
 var require_resolveCommand = __commonJS({
   "node_modules/cross-spawn/lib/util/resolveCommand.js"(exports2, module2) {
     "use strict";
-    var path4 = __webpack_require__(6928);
+    var path4 = __webpack_require__(4547);
     var which = require_which();
     var getPathKey = require_path_key();
     function resolveCommandAttempt(parsed, withoutPathExt) {
@@ -121742,7 +121742,7 @@ var require_readShebang = __commonJS({
 var require_parse2 = __commonJS({
   "node_modules/cross-spawn/lib/parse.js"(exports2, module2) {
     "use strict";
-    var path4 = __webpack_require__(6928);
+    var path4 = __webpack_require__(4547);
     var resolveCommand = require_resolveCommand();
     var escape3 = require_escape();
     var readShebang = require_readShebang();
@@ -131232,7 +131232,7 @@ var import_enquirer = __toESM(require_enquirer());
 var import_fs2 = __webpack_require__(9896);
 var import_promises5 = __webpack_require__(1943);
 var import_events = __webpack_require__(4434);
-var sysPath2 = __toESM(__webpack_require__(6928), 1);
+var sysPath2 = __toESM(__webpack_require__(4547), 1);
 
 // node_modules/readdirp/esm/index.js
 var import_promises3 = __webpack_require__(1455);
@@ -131456,7 +131456,7 @@ function readdirp(root, options2 = {}) {
 // node_modules/chokidar/esm/handler.js
 var import_fs = __webpack_require__(9896);
 var import_promises4 = __webpack_require__(1943);
-var sysPath = __toESM(__webpack_require__(6928), 1);
+var sysPath = __toESM(__webpack_require__(4547), 1);
 var import_os = __webpack_require__(857);
 var STR_DATA = "data";
 var STR_END = "end";
