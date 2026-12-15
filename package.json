@@ -39,5 +39,10 @@
   "dependencies": {
     "@maple-kit/cli": "0.24.0",
     "@maple-kit/core": "0.24.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "8.3.8"
+    }
   }
 }
